@@ -1,2 +1,2 @@
-# Exclude the notebook so GitHub reports this repository as Python.
+*.ipynb linguist-vendored
 *.ipynb linguist-detectable=false
