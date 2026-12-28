@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediction</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #1a1a1a; }
+    h1 { font-size: 1.5rem; margin-bottom: 4px; }
+    .result { font-size: 1.6rem; font-weight: 700; margin: 18px 0 4px; }
+    .prob { color: #666; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 24px; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e5e5e5; }
+    th { width: 60%; font-weight: 600; color: #444; }
+    a { display: inline-block; margin-top: 24px; color: #1a1a1a; }
+  </style>
+</head>
+<body>
+  <h1>Prediction</h1>
+  <p class="result">{{ result }}</p>
+  <p class="prob">Probability of diabetes: {{ probability }}</p>
+
+  <table>
+    {% for key, value in inputs.items() %}
+    <tr><th>{{ key }}</th><td>{{ value }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <a href="/">Run another prediction</a>
+</body>
+</html>
